@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What does the security policy say about customer data?",
+    "document": "security_policy.md",
+    "answer_contains": "confidential"
+  },
+  {
+    "question": "How does AtlasServe generate answers?",
+    "document": "product_notes.md",
+    "answer_contains": "template"
+  },
+  {
+    "question": "What should new team members complete during onboarding?",
+    "document": "handbook.md",
+    "answer_contains": "security training"
+  }
+]

@@ -1,0 +1,8 @@
+fastapi>=0.111
+uvicorn[standard]>=0.30
+pydantic>=2.7
+tensorflow>=2.16
+scikit-learn>=1.4
+numpy>=1.26
+pytest>=8.2
+httpx>=0.27

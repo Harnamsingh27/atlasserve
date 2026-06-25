@@ -1,0 +1,21 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./outputs:/app/outputs
+      - ./data:/app/data
+    environment:
+      ATLASSERVE_DB: /app/outputs/atlas.db
+      ATLASSERVE_MODEL_DIR: /app/outputs/reranker
+
+  tf-serving:
+    image: tensorflow/serving:latest
+    profiles: ["tf-serving"]
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./outputs/saved_model:/models/reranker
+    environment:
+      MODEL_NAME: reranker
